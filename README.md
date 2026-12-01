@@ -6,7 +6,7 @@ Independent consumer repository validating the **InfraFlow Internal Developer Pl
 - **Responsible Team:** `platform-networking`
 - **Target Adapter:** `aws`
 - **InfraFlow Platform Reference:** `TM-threemavithana/infraflow`
-- **Pinned Platform SHA:** `77484547406bee062a58ab7a6c18b07d0ed45379`
+- **Pinned Platform SHA:** `be51718f06a2662099500a710e93e6e8201b4f1c`
 
 ## Architecture & Integration
 
